@@ -1,0 +1,10 @@
+{
+  "version": "31.35.0",
+  "short": "v31.31",
+  "build": 3330,
+  "asset_rev": "31.35.0",
+  "sync_schema": 2700,
+  "min_peer_schema": 2500,
+  "cache_epoch": "31.35.0-r1",
+  "release_date": "2026-12-25"
+}
